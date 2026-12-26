@@ -36,3 +36,4 @@ What it was: A single `embedding TEXT` column added directly to the `incidents` 
 Why rejected: An incident can contain a long, multi-paragraph description that needs to be divided into smaller chunks. One embedding for the entire incident loses chunk-level retrieval granularity.
 
 What would break: The system would not be able to retrieve the three most relevant individual sections of past incidents. It would only retrieve an entire incident as one embedding, reducing retrieval precision and preventing independent chunk-level similarity searches.
+
